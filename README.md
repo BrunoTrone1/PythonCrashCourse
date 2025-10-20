@@ -1,0 +1,2 @@
+# Práctica CAD En este proyecto se documenta la práctica realizada en Crash Course, incluyendo los ejercicios durante la clase.
+BrunoTrone1 edito el README!
